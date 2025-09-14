@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/dashboard.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="dashboard-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar" aria-label="Sidebar Navigation">
+      <div class="sidebar-inner">
+        <div class="brand"><i class="fa-solid fa-chart-line"></i> <strong>Admin</strong>Panel</div>
+        <nav class="side-nav">
+          <ul>
+            <li class="active"><i class="fa-solid fa-house"></i><span> Overview</span></li>
+            <li><i class="fa-solid fa-box"></i><span> Products</span></li>
+            <li><i class="fa-solid fa-receipt"></i><span> Orders</span></li>
+            <li><i class="fa-solid fa-users"></i><span> Users</span></li>
+            <li><i class="fa-solid fa-gear"></i><span> Settings</span></li>
+          </ul>
+        </nav>
+        <div class="sidebar-profile">
+          <img src="images/user-avatar.png" alt="Admin avatar" class="avatar">
+          <div>
+            <strong>Priya</strong>
+            <div class="role">Administrator</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Header -->
+    <header class="dashboard-header">
+      <div class="header-left">
+        <h1>Dashboard</h1>
+        <div class="search">
+          <input type="search" placeholder="Search..." aria-label="Search">
+        </div>
+      </div>
+      <div class="header-right">
+        <div class="notifications" tabindex="0">
+          <i class="fa-solid fa-bell"></i>
+          <span class="badge">3</span>
+        </div>
+        <div class="profile"><i class="fa-solid fa-user-circle"></i> Priya ▾</div>
+      </div>
+    </header>
+
+    <!-- Main -->
+    <main class="dashboard-main">
+      <!-- Stats -->
+      <section class="stats-grid">
+        <article class="stat-card">
+          <div class="icon"><i class="fa-solid fa-indian-rupee-sign"></i></div>
+          <div class="meta">
+            <h3>Revenue</h3>
+            <p class="value">₹120,400</p>
+            <p class="change">+8.2%</p>
+          </div>
+        </article>
+        <article class="stat-card">
+          <div class="icon"><i class="fa-solid fa-users"></i></div>
+          <div class="meta">
+            <h3>Users</h3>
+            <p class="value">8,230</p>
+            <p class="change">+2.1%</p>
+          </div>
+        </article>
+        <article class="stat-card">
+          <div class="icon"><i class="fa-solid fa-receipt"></i></div>
+          <div class="meta">
+            <h3>Orders</h3>
+            <p class="value">1,204</p>
+            <p class="change">-1.2%</p>
+          </div>
+        </article>
+        <article class="stat-card">
+          <div class="icon"><i class="fa-solid fa-chart-line"></i></div>
+          <div class="meta">
+            <h3>Growth</h3>
+            <p class="value">12.5%</p>
+            <p class="change">+3.4%</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Tables -->
+      <section class="tables">
+        <h2>Recent Orders</h2>
+        <div class="table-wrap">
+          <table class="orders">
+            <thead>
+              <tr>
+                <th>Order ID</th><th>Customer</th><th>Product</th>
+                <th>Amount</th><th>Status</th><th>Date</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>#1001</td><td>Arjun</td><td>Widget A</td><td>₹4,500</td><td><span class="badge success">Shipped</span></td><td>2025-09-01</td></tr>
+              <tr><td>#1002</td><td>Neha</td><td>Service B</td><td>₹12,000</td><td><span class="badge warning">Processing</span></td><td>2025-09-02</td></tr>
+              <tr><td>#1003</td><td>Karan</td><td>Widget C</td><td>₹2,300</td><td><span class="badge danger">Cancelled</span></td><td>2025-09-03</td></tr>
+              <tr><td>#1004</td><td>Sana</td><td>Widget A</td><td>₹4,500</td><td><span class="badge success">Delivered</span></td><td>2025-09-04</td></tr>
+              <tr><td>#1005</td><td>Rohit</td><td>Consulting</td><td>₹40,000</td><td><span class="badge success">Paid</span></td><td>2025-09-04</td></tr>
+              <tr><td>#1006</td><td>Priya</td><td>Widget B</td><td>₹6,700</td><td><span class="badge warning">Processing</span></td><td>2025-09-05</td></tr>
+              <tr><td>#1007</td><td>Vikram</td><td>Widget D</td><td>₹1,200</td><td><span class="badge success">Shipped</span></td><td>2025-09-06</td></tr>
+              <tr><td>#1008</td><td>Kriti</td><td>Service C</td><td>₹8,500</td><td><span class="badge success">Delivered</span></td><td>2025-09-07</td></tr>
+            </tbody>
+            <tfoot><tr><td colspan="6">Showing 8 recent orders</td></tr></tfoot>
+          </table>
+        </div>
+
+        <h2>User Analytics</h2>
+        <table class="analytics">
+          <thead>
+            <tr><th colspan="2">User Type</th><th>Count</th><th>Percentage</th><th>Trend</th></tr>
+          </thead>
+          <tbody>
+            <tr><td colspan="2"><i class="fa-solid fa-user-shield"></i> Admin</td><td>12</td><td>0.15%</td><td>↗</td></tr>
+            <tr><td colspan="2"><i class="fa-solid fa-user"></i> Customer</td><td>7,800</td><td>94.7%</td><td>↗</td></tr>
+            <tr><td colspan="2"><i class="fa-solid fa-store"></i> Vendor</td><td>418</td><td>5.1%</td><td>→</td></tr>
+          </tbody>
+          <tfoot><tr><td colspan="5">Total users: 8,230</td></tr></tfoot>
+        </table>
+      </section>
+
+      <!-- Quick Actions -->
+      <aside class="quick-actions">
+        <h2>Quick Actions</h2>
+        <form class="product-form">
+          <fieldset>
+            <legend>Product Information</legend>
+            <label>Product Name <input type="text" required></label>
+            <label>Category
+              <select><option>Electronics</option><option>Apparel</option></select>
+            </label>
+            <label>Price <input type="number" min="0" step="0.01"></label>
+            <label>SKU <input type="text" pattern="[A-Z0-9\-]{3,}" placeholder="ABC-123"></label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Inventory</legend>
+            <label>Stock Quantity <input type="number"></label>
+            <label>Reorder Level <input type="number"></label>
+            <label>Supplier <select><option>Supplier A</option></select></label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Media</legend>
+            <label>Product Image <input type="file" accept="image/*"></label>
+            <label><input type="checkbox"> Featured</label>
+            <label><input type="radio" name="active" checked> Active</label>
+            <label><input type="radio" name="active"> Inactive</label>
+          </fieldset>
+
+          <div class="form-actions">
+            <button class="btn primary"><i class="fa-solid fa-floppy-disk"></i> Save</button>
+            <button class="btn outline"><i class="fa-solid fa-ban"></i> Cancel</button>
+          </div>
+        </form>
+      </aside>
+    </main>
+  </div>
+</body>
+</html>

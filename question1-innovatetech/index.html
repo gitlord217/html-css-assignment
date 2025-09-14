@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="InnovateTech Solutions — Modern software, mobile and consulting services">
+  <title>InnovateTech Solutions</title>
+  <link rel="icon" href="images/favicon.ico">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="page-layout">
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner container">
+      <a href="index.html" class="logo" aria-label="InnovateTech Solutions">
+        <i class="fa-solid fa-lightbulb fa-2x"></i>
+        <span class="company-name">InnovateTech</span>
+      </a>
+
+      <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#services">Services</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-cta">
+        <a class="btn primary" href="#get-started">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= MAIN ================= -->
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero container" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <h1 id="hero-heading">We build scalable digital products that drive growth</h1>
+        <p class="subhead">From web apps to mobile experiences — custom crafted by engineers who care.</p>
+        <div class="hero-ctas">
+          <a href="#services" class="btn primary">Our Services</a>
+          <a href="contact.html" class="btn outline">Contact Sales</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <!-- Placeholder hero image -->
+        <img src="https://via.placeholder.com/800x400?text=Hero+Image" alt="Team working together on a product roadmap">
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services container" aria-labelledby="services-heading">
+      <h2 id="services-heading">Our Services</h2>
+      <p class="lead">Full-stack solutions tailored to your business goals.</p>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="badge">New</div>
+          <i class="fa-solid fa-code service-icon"></i>
+          <h3>Web Development</h3>
+          <p>Responsive, accessible, and high-performance web applications using modern frameworks and standards.</p>
+          <a class="learn-more" href="#">Learn More →</a>
+        </article>
+
+        <article class="service-card">
+          <i class="fa-solid fa-mobile-screen-button service-icon"></i>
+          <h3>Mobile Apps</h3>
+          <p>Native and cross-platform mobile apps with delightful UX and robust backend integrations.</p>
+          <a class="learn-more" href="#">Learn More →</a>
+        </article>
+
+        <article class="service-card">
+          <i class="fa-solid fa-cloud service-icon"></i>
+          <h3>Cloud & DevOps</h3>
+          <p>Infrastructure automation, scalable deployments, and observability for mission-critical systems.</p>
+          <a class="learn-more" href="#">Learn More →</a>
+        </article>
+
+        <article class="service-card">
+          <i class="fa-solid fa-comments service-icon"></i>
+          <h3>Consulting</h3>
+          <p>Product strategy, architecture reviews, and technical due diligence to accelerate delivery.</p>
+          <a class="learn-more" href="#">Learn More →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- About Preview Section -->
+    <aside class="about-preview container" aria-labelledby="about-heading">
+      <h2 id="about-heading">About InnovateTech</h2>
+      <p>InnovateTech Solutions is a team of engineers, designers and strategists building thoughtful digital products for small and large businesses alike.</p>
+      <p>We combine design thinking with engineering excellence to ship products rapidly and reliably.</p>
+
+      <div class="mission-vision">
+        <section class="mission">
+          <h3>Our Mission</h3>
+          <p>Deliver customer-focused software that empowers businesses to grow.</p>
+        </section>
+        <section class="vision">
+          <h3>Our Vision</h3>
+          <p>To be the most trusted partner for digital product innovation.</p>
+        </section>
+      </div>
+
+      <dl class="stats">
+        <dt>Projects Delivered</dt>
+        <dd>120+</dd>
+        <dt>Happy Clients</dt>
+        <dd>90+</dd>
+        <dt>Years Industry Experience</dt>
+        <dd>10+</dd>
+      </dl>
+    </aside>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="contact">
+        <h4>Contact</h4>
+        <address>
+          InnovateTech Solutions<br>
+          42 Founders Way, Techpark<br>
+          Bangalore, India
+        </address>
+        <p>Phone: <a href="tel:+911234567890">+91 12345 67890</a></p>
+        <p>Email: <a href="mailto:hello@innovatetech.example">hello@innovatetech.example</a></p>
+      </div>
+
+      <div class="social">
+        <h4>Follow Us</h4>
+        <ul class="social-list">
+          <li><a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i> Twitter</a></li>
+          <li><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></li>
+          <li><a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i> GitHub</a></li>
+        </ul>
+      </div>
+
+      <div class="copyright">
+        <p>&copy; <span id="year"></span> InnovateTech Solutions. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= SCRIPT ================= -->
+  <script>
+    // Set year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Toggle mobile nav
+    const navToggle = document.querySelector('.nav-toggle');
+    const primaryNav = document.getElementById('primary-nav');
+    navToggle.addEventListener('click', () => {
+      const expanded = navToggle.getAttribute('aria-expanded') === 'true' || false;
+      navToggle.setAttribute('aria-expanded', !expanded);
+      primaryNav.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

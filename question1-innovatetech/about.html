@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — InnovateTech Solutions</title>
+  <link rel="icon" href="images/favicon.ico">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="page-layout">
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner container">
+      <a href="index.html" class="logo" aria-label="InnovateTech Solutions">
+        <i class="fa-solid fa-lightbulb fa-2x"></i>
+        <span class="company-name">InnovateTech</span>
+      </a>
+      <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false">☰</button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-cta"><a class="btn primary" href="contact.html">Get Started</a></div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <!-- Company History -->
+    <section class="company-history container" aria-labelledby="history">
+      <h1 id="history">Company History</h1>
+      <p>Founded in 2015 with a small team of engineers, InnovateTech quickly grew into a trusted partner for digital transformation projects of all sizes.</p>
+      <ol class="timeline">
+        <li><strong>2015</strong> — Company founded, first product shipped.</li>
+        <li><strong>2017</strong> — Expanded into mobile app development.</li>
+        <li><strong>2019</strong> — Opened regional office and scaled engineering team.</li>
+        <li><strong>2022</strong> — Launched InnovateTech Cloud services.</li>
+      </ol>
+    </section>
+
+    <!-- Team -->
+    <section class="team container" aria-labelledby="team">
+      <h2 id="team">Our Team</h2>
+      <div class="team-grid">
+        <article class="team-member">
+          <img src="https://via.placeholder.com/200?text=Asha" alt="Asha Sharma — CEO" class="avatar">
+          <h3>Asha Sharma</h3>
+          <p class="position">CEO</p>
+          <p>Asha leads product strategy with 12+ years in the tech industry.</p>
+        </article>
+
+        <article class="team-member">
+          <img src="https://via.placeholder.com/200?text=Ravi" alt="Ravi Patel — CTO" class="avatar">
+          <h3>Ravi Patel</h3>
+          <p class="position">CTO</p>
+          <p>Ravi oversees engineering and architecture decisions.</p>
+        </article>
+
+        <article class="team-member">
+          <img src="https://via.placeholder.com/200?text=Maya" alt="Maya Singh — Head of Design" class="avatar">
+          <h3>Maya Singh</h3>
+          <p class="position">Head of Design</p>
+          <p>Maya ensures product experiences are intuitive and accessible.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Values -->
+    <section class="values container" aria-labelledby="values">
+      <h2 id="values">Our Values</h2>
+      <ul class="values-list">
+        <li><i class="fa-solid fa-award"></i> <strong>Quality</strong> — We care about craftsmanship and reliability.</li>
+        <li><i class="fa-solid fa-user-check"></i> <strong>Customer-first</strong> — We put user needs at the center.</li>
+        <li><i class="fa-solid fa-handshake"></i> <strong>Transparency</strong> — Clear communication and measurable outcomes.</li>
+        <li><i class="fa-solid fa-graduation-cap"></i> <strong>Continuous learning</strong> — We invest in growth and improvement.</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="contact">
+        <h4>Contact</h4>
+        <address>
+          InnovateTech Solutions<br>
+          42 Founders Way, Techpark<br>
+          Bangalore, India
+        </address>
+      </div>
+      <div class="social">
+        <h4>Follow</h4>
+        <ul class="social-list">
+          <li><a href="#"><i class="fa-brands fa-x-twitter"></i> Twitter</a></li>
+          <li><a href="#"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></li>
+        </ul>
+      </div>
+      <div class="copyright">
+        <p>&copy; <span id="year-about"></span> InnovateTech Solutions.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year-about').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

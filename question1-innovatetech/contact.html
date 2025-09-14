@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — InnovateTech Solutions</title>
+  <link rel="icon" href="images/favicon.ico">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="page-layout">
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner container">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-lightbulb fa-2x"></i>
+        <span class="company-name">InnovateTech</span>
+      </a>
+      <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false">☰</button>
+      <nav id="primary-nav" class="primary-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-cta">
+        <a class="btn primary" href="#contact-form">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <!-- Contact Info -->
+    <section class="contact-info container" aria-labelledby="contact">
+      <h1 id="contact">Contact Us</h1>
+      <address>
+        <i class="fa-solid fa-location-dot"></i> InnovateTech Solutions<br>
+        42 Founders Way, Techpark<br>
+        Bangalore, India
+      </address>
+      <p><i class="fa-solid fa-phone"></i> Phone: <a href="tel:+911234567890">+91 12345 67890</a></p>
+      <p><i class="fa-solid fa-envelope"></i> Email: <a href="mailto:hello@innovatetech.example">hello@innovatetech.example</a></p>
+
+      <h2>Office Hours</h2>
+      <table class="office-hours">
+        <thead>
+          <tr><th>Day</th><th>Open</th><th>Close</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Monday - Friday</td><td>09:00</td><td>18:00</td></tr>
+          <tr><td>Saturday</td><td>10:00</td><td>14:00</td></tr>
+          <tr><td>Sunday</td><td>Closed</td><td>-</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form container" aria-labelledby="form-heading">
+      <h2 id="form-heading">Request a Quote</h2>
+
+      <form id="contact-form" action="#" method="post" enctype="multipart/form-data">
+        <fieldset>
+          <legend>Personal Information</legend>
+          <label for="full-name"><i class="fa-solid fa-user"></i> Full Name *</label>
+          <input id="full-name" name="full-name" type="text" required>
+
+          <label for="email"><i class="fa-solid fa-envelope"></i> Email *</label>
+          <input id="email" name="email" type="email" required>
+
+          <label for="phone"><i class="fa-solid fa-phone"></i> Phone</label>
+          <input id="phone" name="phone" type="tel" placeholder="+91 12345 67890">
+        </fieldset>
+
+        <fieldset>
+          <legend>Inquiry Details</legend>
+          <label for="service"><i class="fa-solid fa-briefcase"></i> Service Interest</label>
+          <select id="service" name="service">
+            <option>Web Development</option>
+            <option>Mobile Apps</option>
+            <option>Consulting</option>
+            <option>Other</option>
+          </select>
+
+          <p>Project Timeline</p>
+          <label><input type="radio" name="timeline" value="asap"> ASAP</label>
+          <label><input type="radio" name="timeline" value="1-3"> 1-3 months</label>
+          <label><input type="radio" name="timeline" value="3-6"> 3-6 months</label>
+          <label><input type="radio" name="timeline" value="6+"> 6+ months</label>
+
+          <label for="budget">Budget Range</label>
+          <input id="budget" name="budget" type="range" min="500" max="50000" step="500">
+          <div class="budget-labels"><span>₹500</span><span>₹50k+</span></div>
+
+          <p>Project Type</p>
+          <label><input type="checkbox" name="ptype" value="new"> New Website</label>
+          <label><input type="checkbox" name="ptype" value="redesign"> Redesign</label>
+          <label><input type="checkbox" name="ptype" value="mobile"> Mobile App</label>
+          <label><input type="checkbox" name="ptype" value="ecom"> E-commerce</label>
+          <label><input type="checkbox" name="ptype" value="other"> Other</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Message</legend>
+          <label for="description">Project Description *</label>
+          <textarea id="description" name="description" rows="4" required></textarea>
+
+          <label for="requirements">Upload Requirements (doc, pdf)</label>
+          <input id="requirements" name="requirements" type="file" accept=".pdf,.doc,.docx,.txt">
+
+          <p>Preferred Contact Method</p>
+          <label><input type="radio" name="contact-method" value="email" checked> Email</label>
+          <label><input type="radio" name="contact-method" value="phone"> Phone</label>
+          <label><input type="radio" name="contact-method" value="video"> Video Call</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Terms</legend>
+          <label><input type="checkbox" name="terms" required> I agree to the Terms and Privacy Policy</label>
+          <label><input type="checkbox" name="subscribe"> Subscribe to our newsletter</label>
+        </fieldset>
+
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Submit</button>
+          <button type="reset" class="btn outline">Reset</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="contact">
+        <h4>Contact</h4>
+        <address>
+          InnovateTech Solutions<br>
+          42 Founders Way, Techpark<br>
+          Bangalore, India
+        </address>
+      </div>
+      <div class="social">
+        <h4>Follow</h4>
+        <ul class="social-list">
+          <li><a href="#"><i class="fa-brands fa-x-twitter"></i> Twitter</a></li>
+          <li><a href="#"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></li>
+        </ul>
+      </div>
+      <div class="copyright">
+        <p>&copy; <span id="year-contact"></span> InnovateTech Solutions.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year-contact').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
